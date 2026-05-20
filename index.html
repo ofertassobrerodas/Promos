@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas Automotivas Exclusivas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-black': '#0A0A0A',
+                        'charcoal': '#121212',
+                        'ice-white': '#F5F5F5',
+                        'lead-gray': '#2D2D2D',
+                        'metal-gray': '#444444',
+                        'border-gray': '#5E5E5E',
+                        'light-gray': '#A1A1A1',
+                        'performance-red': '#E10600',
+                        'ferrari-red': '#C1121F',
+                        'whatsapp-green': '#25D366',
+                        'whatsapp-hover': '#1EBE5D',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0A0A0A;
+            color: #F5F5F5;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(225, 17, 31, 0.2);
+        }
+        
+        .whatsapp-btn {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.25);
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.03);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-deep-black text-ice-white">
+    <!-- Header -->
+    <header class="py-6 px-4 sm:px-6 lg:px-8 border-b border-border-gray">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="https://chatgpt.com/backend-api/estuary/content?id=file_0000000049cc720ea17660a403e36feb&ts=494235&p=fs&cid=1&sig=8c4137a1ef33171beae618adce51ee06df4f1f4f4b7c18ee1ad49cfdb59aa639&v=0" 
+                     alt="Logo" class="h-12">
+                <span class="ml-3 text-xl font-bold hidden sm:inline-block">OFERTAS SOBRE RODAS</span>
+            </div>
+            <a href="https://chat.whatsapp.com/LlIet6Mak89GIYeBQQXXu4" 
+               class="bg-whatsapp-green hover:bg-whatsapp-hover text-deep-black font-bold py-3 px-6 rounded-full whatsapp-btn pulse">
+                👉 ENTRAR NO GRUPO
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                PARE DE PAGAR CARO <span class="text-performance-red">PARA MEXER NO SEU CARRO</span>
+            </h1>
+            <p class="text-light-gray text-xl mb-8 max-w-2xl mx-auto">
+                Receba no WhatsApp os melhores descontos em acessórios, estética automotiva, LED, multimídia, ferramentas e peças.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://chat.whatsapp.com/LlIet6Mak89GIYeBQQXXu4" 
+                   class="bg-whatsapp-green hover:bg-whatsapp-hover text-deep-black font-bold py-4 px-8 rounded-full text-center whatsapp-btn text-lg">
+                    👉 QUERO ECONOMIZAR AGORA
+                </a>
+                <a href="#benefits" class="border border-border-gray hover:border-metal-gray text-light-gray font-bold py-4 px-8 rounded-full text-center transition-colors">
+                    <i class="fas fa-info-circle mr-2"></i> SAIBA MAIS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-16 px-4 sm:px-6 lg:px-8 bg-charcoal">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">
+                O QUE VOCÊ <span class="text-performance-red">VAI ENCONTRAR</span> NO GRUPO
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Benefit 1 -->
+                <div class="bg-lead-gray p-8 rounded-xl border border-border-gray hover:border-ferrari-red transition-all duration-300 card-hover">
+                    <div class="text-ferrari-red text-4xl mb-4">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Até 70% OFF</h3>
+                    <p class="text-light-gray">Produtos automotivos muito abaixo do preço de loja.</p>
+                </div>
+                
+                <!-- Benefit 2 -->
+                <div class="bg-lead-gray p-8 rounded-xl border border-border-gray hover:border-ferrari-red transition-all duration-300 card-hover">
+                    <div class="text-ferrari-red text-4xl mb-4">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Promoções Relâmpago</h3>
+                    <p class="text-light-gray">Ofertas antes do estoque acabar.</p>
+                </div>
+                
+                <!-- Benefit 3 -->
+                <div class="bg-lead-gray p-8 rounded-xl border border-border-gray hover:border-ferrari-red transition-all duration-300 card-hover">
+                    <div class="text-ferrari-red text-4xl mb-4">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Cupons Secretos</h3>
+                    <p class="text-light-gray">Descontos que muita gente nem encontra.</p>
+                </div>
+                
+                <!-- Benefit 4 -->
+                <div class="bg-lead-gray p-8 rounded-xl border border-border-gray hover:border-ferrari-red transition-all duration-300 card-hover">
+                    <div class="text-ferrari-red text-4xl mb-4">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Tudo para seu carro</h3>
+                    <p class="text-light-gray">LED, multimídia, estética, ferramentas e acessórios.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://chat.whatsapp.com/LlIet6Mak89GIYeBQQXXu4" 
+                   class="bg-whatsapp-green hover:bg-whatsapp-hover text-deep-black font-bold py-4 px-8 rounded-full inline-block whatsapp-btn text-lg">
+                    🚗 QUERO ENTRAR NO GRUPO
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">
+                O QUE <span class="text-performance-red">DIZEM</span> QUEM JÁ ESTÁ NO GRUPO
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-lead-gray p-6 rounded-xl border border-border-gray">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-metal-gray flex items-center justify-center text-2xl">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Carlos E.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-light-gray">
+                        "Comprei um kit de LED por metade do preço que vi em outras lojas. O grupo vale muito a pena!"
+                    </p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-lead-gray p-6 rounded-xl border border-border-gray">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-metal-gray flex items-center justify-center text-2xl">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Fernanda R.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-light-gray">
+                        "Finalmente encontrei um lugar com descontos reais para peças do meu carro. Economizei R$1200 em 2 meses!"
+                    </p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-lead-gray p-6 rounded-xl border border-border-gray">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-metal-gray flex items-center justify-center text-2xl">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Ricardo T.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-light-gray">
+                        "As promoções relâmpago são incríveis. Peguei um som automotivo top por menos da metade do preço."
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://chat.whatsapp.com/LlIet6Mak89GIYeBQQXXu4" 
+                   class="bg-whatsapp-green hover:bg-whatsapp-hover text-deep-black font-bold py-4 px-8 rounded-full inline-block whatsapp-btn text-lg">
+                    🔥 QUERO PARTICIPAR DAS PROMOÇÕES
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-charcoal">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">
+                PERGUNTAS <span class="text-performance-red">FREQUENTES</span>
+            </h2>
+            
+            <div class="max-w-3xl mx-auto">
+                <!-- FAQ 1 -->
+                <div class="mb-6 border-b border-border-gray pb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-xl font-bold">Como funciona o grupo?</h3>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-light-gray">
+                            O grupo é no WhatsApp onde compartilhamos promoções exclusivas, cupons de desconto e ofertas relâmpago para produtos automotivos. Você recebe alertas direto no seu celular quando surgem as melhores oportunidades.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="mb-6 border-b border-border-gray pb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-xl font-bold">É gratuito participar?</h3>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-light-gray">
+                            Sim, totalmente gratuito! Nosso objetivo é reunir entusiastas de carros que querem economizar em acessórios e peças. Não cobramos nada pela participação.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="mb-6 border-b border-border-gray pb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-xl font-bold">Quais tipos de produtos são anunciados?</h3>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-light-gray">
+                            Tudo para seu carro: sistemas de áudio, LEDs, peças de performance, acessórios internos e externos, ferramentas, produtos de estética automotiva e muito mais.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="mb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left">
+                        <h3 class="text-xl font-bold">Como são selecionadas as ofertas?</h3>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-light-gray">
+                            Nossa equipe verifica cada oferta para garantir que realmente são bons negócios. Só compartilhamos promoções com desconto significativo em relação ao preço normal de mercado.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 text-center">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6">
+                NÃO PAGUE MAIS CARO <span class="text-performance-red">PELO SEU HOBBY</span>
+            </h2>
+            <p class="text-xl text-light-gray mb-10">
+                Entre agora no grupo e comece a economizar hoje mesmo em tudo para seu carro.
+            </p>
+            <a href="https://chat.whatsapp.com/LlIet6Mak89GIYeBQQXXu4" 
+               class="bg-whatsapp-green hover:bg-whatsapp-hover text-deep-black font-bold py-5 px-12 rounded-full inline-block whatsapp-btn text-xl">
+                👉 ENTRAR NO GRUPO AGORA
+            </a>
+            <p class="mt-6 text-light-gray">
+                <i class="fas fa-lock mr-2"></i> 100% gratuito • Sem spam • Só ofertas boas
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 sm:px-6 lg:px-8 border-t border-border-gray">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <img src="https://chatgpt.com/backend-api/estuary/content?id=file_0000000049cc720ea17660a403e36feb&ts=494235&p=fs&cid=1&sig=8c4137a1ef33171beae618adce51ee06df4f1f4f4b7c18ee1ad49cfdb59aa639&v=0" 
+                         alt="Logo" class="h-10">
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-light-gray mb-2">© 2023 Ofertas Sobre Rodas. Todos os direitos reservados.</p>
+                    <p class="text-light-gray text-sm">
+                        Este não é um grupo oficial de nenhuma marca. Somos entusiastas compartilhando promoções.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle Functionality
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1288540046258567');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1288540046258567&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+</body>
+</html>
